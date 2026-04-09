@@ -1,0 +1,469 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{	margin: 0;
+	padding: 0;
+}
+
+body{
+	font-family: 'nunito', serif;
+	background: #FFFFFF;
+	 padding-top: 147px; 
+}
+
+#Contenedor{
+	width: 1200px;      
+	margin:auto;
+	background: #fcfcf5;
+}
+
+a{
+	text-decoration: none;
+	color:#f6f7eb;
+}
+
+/* Header */
+#Superior {
+    background-color: #030027;
+    padding-top: 20px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+#logo {
+    width: 150px;
+}
+
+
+nav{
+	display: flex;
+	justify-content: center;
+}
+
+.banner{
+	color: #f6f7eb;
+	font-size: 20px;
+	padding: 20px 35px;
+	transition: all 0.3s ease;
+}
+
+.banner:hover{
+	background-color: #0f3057;
+	color: #f6f7eb;
+}
+
+
+/* Slide Show */
+
+#Slide {
+    width: 1200px;
+    overflow: hidden;
+}
+
+#Slide ul {
+    list-style: none;
+    width: 4100px;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    animation: slide 20s infinite alternate;
+}
+
+.SC01 img {
+    width: 1200px; 
+    height: auto;
+    display: block;
+}
+
+@keyframes slide {
+    0% { margin-left: 0px; }
+    20% { margin-left: 0px; }
+    
+    25% { margin-left: -1200px; }
+    45% { margin-left: -1200px; }
+    
+    50% { margin-left: -2400px; }
+    70% { margin-left: -2400px; }
+    
+    75% { margin-left: -3600px; }
+    100% { margin-left: -3600px; }
+}
+
+/* Cajas */
+
+.Caja01{
+	margin: 30px 50px 30px 50px;
+}
+
+.SubCaja01 {
+    display: flex;
+    background: #0f3057;
+    border: 1px solid #030027;
+    margin-bottom: 30px;
+    align-items: stretch;
+}
+
+.SubCaja01.reverse {
+    flex-direction: row-reverse;
+}
+
+.texto {
+    padding: 40px;
+    flex: 1;
+	color: #FFFFFF;
+}
+
+.Img01 {
+    flex: 1;
+    overflow: hidden;
+}
+
+.Img01 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.Titu01 {
+	color: #f6f7eb;
+    font-family: 'Marcellus', serif;
+    font-size: 55px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.sec01 {
+    font-size: 18px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.Lista01 {
+    font-size: 13px;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+/* Newsletter */
+
+.Caja02 {
+    background: #f6f7eb url('https://images.pexels.com/photos/1395305/pexels-photo-1395305.jpeg');
+    background-size: cover;
+    padding: 80px 20px; 
+    text-align: center;
+    color: #f6f7eb;
+    display: flex;
+    justify-content: center;
+}
+
+.SubCaja02 {
+    background: rgba(15, 48, 87, 0.8);
+    padding: 60px 40px;
+    border-radius: 30px;
+    width: 800px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.Sub01 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.SubCaja02 p {
+    font-size: 15px;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    line-height: 1.4;
+    color: #f0f0f0;
+}
+
+/* Formulario */
+.formu {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.formu input {
+    width: 400px;
+    padding: 15px;
+    border: none;
+ 
+    color: #A4A4A4;
+    font-family: inherit;
+    text-align: center;
+    outline: none;
+}
+
+.formu input:last-of-type {
+    margin-bottom: 15px;
+}
+
+.formu button {
+    background: #FFAB00;
+    width: 430px; 
+    padding: 15px;
+    color: #FFFFFF;
+    border: none;
+    text-transform: capitalize;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.formu button:hover {
+    background-color: #e69a00;
+}
+
+/* Footer */
+
+footer {
+    background-color: #030027;
+    color: #f6f7eb;
+    padding: 60px 80px;
+}
+
+#FCaja {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+    max-width: 1200px;
+    margin: auto;
+}
+
+.F01 {
+    text-align: left;
+}
+
+.F01 img {
+    width: 180px;
+    margin-bottom: 15px;
+}
+
+.F01 p {
+    font-size: 15px;
+}
+
+.F02 {
+    text-align: right;
+}
+
+.F02 p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+	margin-right: 70px;
+    letter-spacing: 1px;
+}
+
+
+.icons {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.icons img {
+    width: 50px; 
+    height: 50px;
+    border-radius: 50%; 
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.icons img:hover {
+    transform: scale(1.5); 
+}
+
+/* Colleciones */
+
+.Caja06 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.Titu02 {
+    font-family: 'Marcellus', serif;
+    font-size: 55px;
+    margin-bottom: 50px;
+	color: #030027;
+	text-align: center;
+}
+
+.GCole {
+    display: grid;
+	gap: 20px;
+	grid-template-columns: repeat(3, 1fr);
+}
+
+
+.CajaC {
+    position: relative; 
+    height: 400px;
+    overflow: hidden;
+}
+
+.CajaC img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.dow01{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(3, 0, 39, 0.6);
+    color: #f6f7eb;
+    text-decoration: none;
+    padding: 15px 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.dow01:hover {
+    background: rgba(3, 0, 39, 0.8);
+}
+
+
+.Cole07 {
+    margin: 50px;
+}
+
+.Cole07 a {
+    color: #030027;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+.audio {
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 5px;
+}
+
+.audio audio {
+    width: 1000PX; 
+}
+
+
+/* Sobre Nosotros */
+
+.Caja05 .Titu02{
+	margin-top: 50px;
+}
+.parra01{
+	font-family: 'nunito', sans-serif;
+    font-size: 20px;
+    color: #030027;
+	width: 900px;
+    margin: auto;
+    text-align: center;
+	padding-bottom: 50px;
+}
+
+
+.SNMov{
+    height: 5px;
+    margin: auto; 
+    position: relative;
+	bottom: 25px;
+	
+    animation-name: anima;
+    animation-duration: 5s;
+    animation-delay: 1s;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+	border-radius: 3px;
+}
+
+@keyframes anima{
+	0% {width: 0%; background: #030027;}
+    50% {width: 500px; background:#0f3057; }
+	100% {width: 0%; background: #030027;}
+}
+
+
+/* Contacto */
+
+.Caja07 {
+    margin: auto;
+    padding: 80px 50px;
+}
+
+
+.SubCaja07 {
+    display: flex;
+    gap: 50px;
+
+}
+
+.Cformu {
+    flex: 1;
+    text-align: left;
+}
+
+.Titu02 {
+    font-family: 'Marcellus', serif;
+    font-size: 45px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+.formu {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+.formu input, 
+.formu textarea {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px;
+    border: 1px solid #e0e0d5;
+    font-family: 'nunito';
+    outline: none;
+}
+
+.formu textarea {
+    height: 120px;
+    resize: none;
+    margin-bottom: 20px;
+}
+
+
+.formu button{
+	width: 484px;
+}
+.text06 {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #030027;
+    width: 450px;
+}
+
+.mapa {
+    flex: 1;
+    height: 550px;
+}
